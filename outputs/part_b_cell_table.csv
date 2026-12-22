@@ -1,0 +1,27 @@
+cell,restaurants,mean_orders
+Biryani | Mid,81,627.2469135802469
+North Indian | Mid,121,551.4214876033058
+Biryani | Budget,22,514.5
+Biryani | Premium,13,488.84615384615387
+North Indian | Premium,46,477.8478260869565
+Fast Food | Budget,82,474.1219512195122
+Fast Food | Mid,73,456.3835616438356
+South Indian | Mid,36,442.6666666666667
+South Indian | Budget,86,442.48837209302326
+Chinese | Mid,92,404.3369565217391
+Mughlai | Mid,28,372.2857142857143
+North Indian | Budget,24,366.5416666666667
+Chinese | Budget,35,365.22857142857146
+Pizza | Mid,50,343.66
+Pizza | Premium,37,337.97297297297297
+Mughlai | Premium,37,332.4594594594595
+Street Food | Budget,69,282.0289855072464
+Bakery | Budget,52,261.6730769230769
+Chinese | Premium,14,260.0
+Desserts | Mid,56,237.58928571428572
+Desserts | Budget,38,193.18421052631578
+Bakery | Mid,18,185.77777777777777
+Continental | Luxe,36,174.38888888888889
+Healthy Bowls | Premium,33,171.6060606060606
+Continental | Premium,21,151.95238095238096
+Healthy Bowls | Mid,16,123.75
