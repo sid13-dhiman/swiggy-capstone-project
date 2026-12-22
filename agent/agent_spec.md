@@ -24,7 +24,7 @@ None else than reading the information that has been pasted. It doesn't navigate
 
 Degree of Autonomy
 
-Co-pilot (the chatbot above). A person reviews and makes a decision after it drafts and explains a recommendation. This is correct because the data is a single monthly snapshot and only one of the three selections is stable, thus it shouldn't act independently.
+Co-pilot comes at second place in AI autonomy ladder(the chatbot is at first place). A person reviews and makes a decision after it drafts and explains a recommendation. This is correct because the data is a single monthly snapshot and only one of the three selections is stable, thus it shouldn't act independently.
 
 Guardrails
 Names, phone numbers, emails, addresses, order histories, and other personally identifying information should never be requested, repeated, or stored. If someone has pasted anything, ask them to delete it and begin a new conversation instead of using it. Before the assistant receives the data, it must be anonymized.
