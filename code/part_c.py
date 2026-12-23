@@ -45,7 +45,7 @@ def main():
     cuisine = build_tables(load_clean_tier1())[0]
 
     base = score_table(cuisine, BASE)
-    base.to_csv(OUT / "part_c_scores.csv", index=False)
+    base.to_csv(OUT / "part_c_scores.csv", index=False, float_format="%.4f")
 
     picks = top_three(base)
     alternatives = {
